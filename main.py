@@ -9,6 +9,7 @@ variable.
 
 import os
 
+# Single bold prediction line.
 LINE = (
     "By December 2027, over a million AI agents will hold their own "
     "crypto wallets and pay each other for work, with no human "
